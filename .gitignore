@@ -1,0 +1,30 @@
+# Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE
+.idea/
+.DS_Store
+
+# Local machine / secrets (NO subir)
+local.properties
+*.jks
+*.keystore
+
+# Python virtualenv y directorios temporales de modelos
+venv_onnx/
+temp_models/
+temp_onnx_model/
+models_temp/
+
+# Modelos TTS grandes: descárgalos con los scripts download_onnx_*.sh
+*.onnx
+*.tflite
+*.lite
+*.7z

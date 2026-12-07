@@ -1,0 +1,12 @@
+# Copia este archivo a local.properties y rellena tus valores.
+# local.properties está ignorado por git y NO se sube al repositorio.
+
+sdk.dir=/ruta/a/Android/Sdk
+
+# DeepSeek (https://platform.deepseek.com/)
+DEEPSEEK_API_KEY=
+
+# Tencent Cloud TTS (https://console.cloud.tencent.com/cam/capi)
+TENCENT_SECRET_ID=
+TENCENT_SECRET_KEY=
+TENCENT_APP_ID=0

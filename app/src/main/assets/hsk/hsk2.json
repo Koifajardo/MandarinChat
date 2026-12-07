@@ -1,0 +1,1358 @@
+{
+  "level": 2,
+  "level_name": "HSK 2",
+  "source": "hsk.academy",
+  "count": 150,
+  "words": [
+    {
+      "simplified": "吧",
+      "traditional": "吧",
+      "pinyin": "ba",
+      "translation": {
+        "es": "(pm.) usado al final de una oración para expresar interrogación especulativa; usado al final de una oración imperativa",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "白",
+      "traditional": "白",
+      "pinyin": "bái",
+      "translation": {
+        "es": "(adj.) blanco",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "百",
+      "traditional": "百",
+      "pinyin": "bǎi",
+      "translation": {
+        "es": "(num.) ciento; cien",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "帮助",
+      "traditional": "幫助",
+      "pinyin": "bāng zhù",
+      "translation": {
+        "es": "(v.) ayudar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "报纸",
+      "traditional": "報紙",
+      "pinyin": "bào zhǐ",
+      "translation": {
+        "es": "(n.) periódico",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "比",
+      "traditional": "比",
+      "pinyin": "bǐ",
+      "translation": {
+        "es": "(prep.) usado para comparar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "别",
+      "traditional": "別",
+      "pinyin": "bié",
+      "translation": {
+        "es": "(adv.) imperativo negativo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "宾馆",
+      "traditional": "賓館",
+      "pinyin": "bīn guǎn",
+      "translation": {
+        "es": "(n.) hotel",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "长",
+      "traditional": "長(形容詞)",
+      "pinyin": "cháng",
+      "translation": {
+        "es": "(adj.) largo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "唱歌",
+      "traditional": "唱歌",
+      "pinyin": "chàng gē",
+      "translation": {
+        "es": "(v.) cantar; (v.) salir",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "出",
+      "traditional": "出",
+      "pinyin": "chū",
+      "translation": {
+        "es": "(v.) ocurrir; pasar; suceder; (v.) usado despué de un verbo para indicar una tendencia; una tendencia",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "穿",
+      "traditional": "穿",
+      "pinyin": "chuān",
+      "translation": {
+        "es": "(v.) vestirse; ponerse",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "次",
+      "traditional": "次",
+      "pinyin": "cì",
+      "translation": {
+        "es": "(cn.) vez",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "从",
+      "traditional": "從",
+      "pinyin": "cóng",
+      "translation": {
+        "es": "(prep.) de; desde",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "错",
+      "traditional": "錯",
+      "pinyin": "cuò",
+      "translation": {
+        "es": "(adj.) erróneo; incorrecto",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "打篮球",
+      "traditional": "打籃球",
+      "pinyin": "dǎ lán qiú",
+      "translation": {
+        "es": "jugar al baloncesto",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "大家",
+      "traditional": "大家",
+      "pinyin": "dà jiā",
+      "translation": {
+        "es": "(pron.) todos",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "到",
+      "traditional": "到",
+      "pinyin": "dào",
+      "translation": {
+        "es": "(v.) llegar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "得",
+      "traditional": "得(助詞)",
+      "pinyin": "de",
+      "translation": {
+        "es": "(ae.) signo de complemento verbal",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "等",
+      "traditional": "等(動詞)",
+      "pinyin": "děng",
+      "translation": {
+        "es": "(v.) esperar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "弟弟",
+      "traditional": "弟弟",
+      "pinyin": "dì di",
+      "translation": {
+        "es": "(n.) hermano menor",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "第一",
+      "traditional": "第一",
+      "pinyin": "dì yī",
+      "translation": {
+        "es": "(num.) primero",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "懂",
+      "traditional": "懂",
+      "pinyin": "dǒng",
+      "translation": {
+        "es": "(v.) entender",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "对",
+      "traditional": "對(介詞)",
+      "pinyin": "duì",
+      "translation": {
+        "es": "(adj.) correcto; (prep.) a; hacia",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "对",
+      "traditional": "對(形容詞)",
+      "pinyin": "duì",
+      "translation": {
+        "es": "(adj.) correcto; (prep.) a; hacia",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "房间",
+      "traditional": "房間",
+      "pinyin": "fáng jiān",
+      "translation": {
+        "es": "(n.) habitación; cuarto",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "非常",
+      "traditional": "非常",
+      "pinyin": "fēi cháng",
+      "translation": {
+        "es": "(adv.) muy",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "服务员",
+      "traditional": "服務員",
+      "pinyin": "fú wù yuán",
+      "translation": {
+        "es": "(n.) camarero",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "高",
+      "traditional": "高",
+      "pinyin": "gāo",
+      "translation": {
+        "es": "(adj.) alto",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "告诉",
+      "traditional": "告訴",
+      "pinyin": "gào su",
+      "translation": {
+        "es": "(v.) decir, contar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "哥哥",
+      "traditional": "哥哥",
+      "pinyin": "gē ge",
+      "translation": {
+        "es": "(n.) hermano mayor",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "给",
+      "traditional": "給",
+      "pinyin": "gěi",
+      "translation": {
+        "es": "(v.) dar; entregar; (prep.) por",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "公共汽车",
+      "traditional": "公共汽車",
+      "pinyin": "gōng gòng qì chē",
+      "translation": {
+        "es": "(n.) autobús",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "公司",
+      "traditional": "公司",
+      "pinyin": "gōng sī",
+      "translation": {
+        "es": "(n.) compañía; empresa",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "贵",
+      "traditional": "貴",
+      "pinyin": "guì",
+      "translation": {
+        "es": "(adj.) caro",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "过",
+      "traditional": "過(助詞)",
+      "pinyin": "guo",
+      "translation": {
+        "es": "(aux.) usado despué de un verbo para referirse a una acción terminada; referirse a una acción terminada",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "孩子",
+      "traditional": "孩子",
+      "pinyin": "hái zi",
+      "translation": {
+        "es": "(n.) hijos (incluida hija); (n.) niño",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "还",
+      "traditional": "還(副詞)",
+      "pinyin": "hái",
+      "translation": {
+        "es": "(adv.) todaví; (adv.) además",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "好吃",
+      "traditional": "好吃",
+      "pinyin": "hǎo chī",
+      "translation": {
+        "es": "delicioso",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "黑",
+      "traditional": "黑",
+      "pinyin": "hēi",
+      "translation": {
+        "es": "(adj.) negro",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "红",
+      "traditional": "紅",
+      "pinyin": "hóng",
+      "translation": {
+        "es": "(adj.) rojo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "火车站",
+      "traditional": "火車站",
+      "pinyin": "huǒ chē zhàn",
+      "translation": {
+        "es": "(n.) estación ferroviaria",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "机场",
+      "traditional": "機場",
+      "pinyin": "jī chǎng",
+      "translation": {
+        "es": "(n.) aeropuerto",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "鸡蛋",
+      "traditional": "雞蛋",
+      "pinyin": "jī dàn",
+      "translation": {
+        "es": "(n.) huevo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "件",
+      "traditional": "件",
+      "pinyin": "jiàn",
+      "translation": {
+        "es": "(cn.) clasificador de traje o de asunto",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "教室",
+      "traditional": "教室",
+      "pinyin": "jiào shì",
+      "translation": {
+        "es": "(n.) sala de clase",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "姐姐",
+      "traditional": "姐姐",
+      "pinyin": "jiě jie",
+      "translation": {
+        "es": "(n.) hermana mayor",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "介绍",
+      "traditional": "介紹",
+      "pinyin": "jiè shào",
+      "translation": {
+        "es": "(v.) hacer presentación; (n.) introducción; presentación",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "近",
+      "traditional": "近",
+      "pinyin": "jìn",
+      "translation": {
+        "es": "(adj.) cerca; (adj.) íntimo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "进",
+      "traditional": "進",
+      "pinyin": "jìn",
+      "translation": {
+        "es": "(v.) entrar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "就",
+      "traditional": "就",
+      "pinyin": "jiù",
+      "translation": {
+        "es": "(adv.) pues ya; (adv.) inmediatamente; tan pronto como",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "觉得",
+      "traditional": "覺得",
+      "pinyin": "jué de",
+      "translation": {
+        "es": "(v.) parecer a uno; creer que",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "咖啡",
+      "traditional": "咖啡",
+      "pinyin": "kā fēi",
+      "translation": {
+        "es": "(n.) café",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "开始",
+      "traditional": "開始",
+      "pinyin": "kāi shǐ",
+      "translation": {
+        "es": "(v.) empezar; (n.) a comienzo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "考试",
+      "traditional": "考試",
+      "pinyin": "kǎo shì",
+      "translation": {
+        "es": "(n.) examen",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "可能",
+      "traditional": "可能",
+      "pinyin": "kě néng",
+      "translation": {
+        "es": "(va.) posiblemente; (adj.) posible; probable",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "可以",
+      "traditional": "可以",
+      "pinyin": "kě yǐ",
+      "translation": {
+        "es": "(va.) poder (de permiso); (adj.) pasable; no tan malo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "课",
+      "traditional": "課",
+      "pinyin": "kè",
+      "translation": {
+        "es": "(n.) lección; (n.) clase",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "快",
+      "traditional": "快",
+      "pinyin": "kuài",
+      "translation": {
+        "es": "(adj.) rápido; (adv.) próximamente",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "快乐",
+      "traditional": "快樂",
+      "pinyin": "kuài lè",
+      "translation": {
+        "es": "(adj.) alegre; contento; (n.) felicidad",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "累",
+      "traditional": "累",
+      "pinyin": "lèi",
+      "translation": {
+        "es": "(adj.) cansado; fatigado",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "离",
+      "traditional": "離",
+      "pinyin": "lí",
+      "translation": {
+        "es": "(prep.) distancia",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "两",
+      "traditional": "兩",
+      "pinyin": "liǎng",
+      "translation": {
+        "es": "(num.) dos",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "零",
+      "traditional": "零",
+      "pinyin": "líng",
+      "translation": {
+        "es": "(num.) cero",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "路",
+      "traditional": "路",
+      "pinyin": "lù",
+      "translation": {
+        "es": "(n.) camino; (cn.) ruta de autobús etc.",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "旅游",
+      "traditional": "旅遊",
+      "pinyin": "lv3 yóu",
+      "translation": {
+        "es": "(v.) viajar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "卖",
+      "traditional": "賣",
+      "pinyin": "mài",
+      "translation": {
+        "es": "(v.) vender",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "慢",
+      "traditional": "慢",
+      "pinyin": "màn",
+      "translation": {
+        "es": "(adj.) despacio",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "忙",
+      "traditional": "忙",
+      "pinyin": "máng",
+      "translation": {
+        "es": "(adj.) ocupado; (v.) estar ocupado en",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "每",
+      "traditional": "每",
+      "pinyin": "měi",
+      "translation": {
+        "es": "(pron.) cada",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "妹妹",
+      "traditional": "妹妹",
+      "pinyin": "mèi mei",
+      "translation": {
+        "es": "(n.) hermana menor",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "门",
+      "traditional": "門",
+      "pinyin": "mén",
+      "translation": {
+        "es": "(n.) puerta; entrada; salida; (cn.) asignatura en escuela",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "面条",
+      "traditional": "面條",
+      "pinyin": "miàn tiáo",
+      "translation": {
+        "es": "(n.) fideos chinos, tallarines chinos",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "男",
+      "traditional": "男",
+      "pinyin": "nán",
+      "translation": {
+        "es": "(n.) varón",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "您",
+      "traditional": "您",
+      "pinyin": "nín",
+      "translation": {
+        "es": "(pron.) usted",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "牛奶",
+      "traditional": "牛奶",
+      "pinyin": "niú nǎi",
+      "translation": {
+        "es": "(n.) leche de vaca",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "女",
+      "traditional": "女",
+      "pinyin": "nǚ",
+      "translation": {
+        "es": "(n.) mujer",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "旁边",
+      "traditional": "旁邊",
+      "pinyin": "páng biān",
+      "translation": {
+        "es": "(n.) lado; al lado; cerca de",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "跑步",
+      "traditional": "跑步",
+      "pinyin": "pǎo bù",
+      "translation": {
+        "es": "(v.) correr",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "便宜",
+      "traditional": "便宜",
+      "pinyin": "pián yi",
+      "translation": {
+        "es": "(adj.) barato",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "票",
+      "traditional": "票",
+      "pinyin": "piào",
+      "translation": {
+        "es": "(n.) boleto; billete",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "妻子",
+      "traditional": "妻子",
+      "pinyin": "qī zi",
+      "translation": {
+        "es": "(n.) esposa",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "起床",
+      "traditional": "起床",
+      "pinyin": "qǐ chuáng",
+      "translation": {
+        "es": "(v.) levantarse (de la cama)",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "千",
+      "traditional": "千",
+      "pinyin": "qiān",
+      "translation": {
+        "es": "(num.) mil",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "铅笔",
+      "traditional": "鉛筆",
+      "pinyin": "qiān bǐ",
+      "translation": {
+        "es": "(n.) lápiz",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "晴",
+      "traditional": "晴",
+      "pinyin": "qíng",
+      "translation": {
+        "es": "(adj.) hace buen tiempo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "去年",
+      "traditional": "去年",
+      "pinyin": "qù nián",
+      "translation": {
+        "es": "(n.) el año pasado",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "让",
+      "traditional": "讓",
+      "pinyin": "ràng",
+      "translation": {
+        "es": "(v.) dejar a uno a hacer; (v) ceder",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "日",
+      "traditional": "日",
+      "pinyin": "rì",
+      "translation": {
+        "es": "(n.) día",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "上班",
+      "traditional": "上班",
+      "pinyin": "shàng bān",
+      "translation": {
+        "es": "(v.) ir al trabajo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "身体",
+      "traditional": "身體",
+      "pinyin": "shēn tǐ",
+      "translation": {
+        "es": "(n.) cuerpo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "生病",
+      "traditional": "生病",
+      "pinyin": "shēng bìng",
+      "translation": {
+        "es": "(v.) caer enfermo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "生日",
+      "traditional": "生日",
+      "pinyin": "shēng rì",
+      "translation": {
+        "es": "(n.) cumpleaños",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "时间",
+      "traditional": "時間",
+      "pinyin": "shí jiān",
+      "translation": {
+        "es": "(n.) tiempo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "事情",
+      "traditional": "事情",
+      "pinyin": "shì qing",
+      "translation": {
+        "es": "(n.) asunto; actividad",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "手表",
+      "traditional": "手表",
+      "pinyin": "shǒu biǎo",
+      "translation": {
+        "es": "(n.) reloj de muñeca",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "手机",
+      "traditional": "手機",
+      "pinyin": "shǒu jī",
+      "translation": {
+        "es": "(n.) teléfono móvil; celular",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "说话",
+      "traditional": "說話",
+      "pinyin": "shuō huà",
+      "translation": {
+        "es": "(v.) hablar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "送",
+      "traditional": "送",
+      "pinyin": "sòng",
+      "translation": {
+        "es": "(v.) regalar; (v.) despedir a uno",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "虽然…但是…",
+      "traditional": "雖然…但是…",
+      "pinyin": "suī rán …dàn shì …",
+      "translation": {
+        "es": "aunque… aún…; incluso si… sin embargo…",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "它",
+      "traditional": "它",
+      "pinyin": "tā",
+      "translation": {
+        "es": "(pron.) ello (pronombre neutro )",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "踢足球",
+      "traditional": "踢足球",
+      "pinyin": "tī zú qiú",
+      "translation": {
+        "es": "jugar al fútbol",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "题",
+      "traditional": "題",
+      "pinyin": "tí",
+      "translation": {
+        "es": "(n.) problema (en un examen)",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "跳舞",
+      "traditional": "跳舞",
+      "pinyin": "tiào wǔ",
+      "translation": {
+        "es": "(vs.) bailar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "外",
+      "traditional": "外",
+      "pinyin": "wài",
+      "translation": {
+        "es": "(n.) fuera; (n.) no de la misma entidad",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "完",
+      "traditional": "完",
+      "pinyin": "wán",
+      "translation": {
+        "es": "(v.) terminado",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "玩",
+      "traditional": "玩",
+      "pinyin": "wán",
+      "translation": {
+        "es": "(v.) jugar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "晚上",
+      "traditional": "晚上",
+      "pinyin": "wǎn shang",
+      "translation": {
+        "es": "(n.) por la noche",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "往",
+      "traditional": "往",
+      "pinyin": "wǎng",
+      "translation": {
+        "es": "(prep.) a; hacia",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "为什么",
+      "traditional": "為什麽",
+      "pinyin": "wèi shén me",
+      "translation": {
+        "es": "¿por qué?",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "问",
+      "traditional": "問",
+      "pinyin": "wèn",
+      "translation": {
+        "es": "(v.) preguntar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "问题",
+      "traditional": "問題",
+      "pinyin": "wèn tí",
+      "translation": {
+        "es": "(n.) pregunta; problema",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "希望",
+      "traditional": "希望",
+      "pinyin": "xī wàng",
+      "translation": {
+        "es": "(v.) desear; (n.) deseo; esperanza",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "西瓜",
+      "traditional": "西瓜",
+      "pinyin": "xī guā",
+      "translation": {
+        "es": "(n.) sandí",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "洗",
+      "traditional": "洗",
+      "pinyin": "xǐ",
+      "translation": {
+        "es": "(v.) lavar; (v.) revelar y hacer copias de foto",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "小时",
+      "traditional": "小時",
+      "pinyin": "xiǎo shí",
+      "translation": {
+        "es": "(n.) hora",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "笑",
+      "traditional": "笑",
+      "pinyin": "xiào",
+      "translation": {
+        "es": "(v.) reirse",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "新",
+      "traditional": "新",
+      "pinyin": "xīn",
+      "translation": {
+        "es": "(adj.) nuevo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "姓",
+      "traditional": "姓",
+      "pinyin": "xìng",
+      "translation": {
+        "es": "(n.) apellido; (v.) apellidarse",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "休息",
+      "traditional": "休息",
+      "pinyin": "xiū xi",
+      "translation": {
+        "es": "(v.) descansar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "雪",
+      "traditional": "雪",
+      "pinyin": "xuě",
+      "translation": {
+        "es": "(n.) nieve",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "颜色",
+      "traditional": "顔色",
+      "pinyin": "yán sè",
+      "translation": {
+        "es": "(n.) color",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "眼睛",
+      "traditional": "眼睛",
+      "pinyin": "yǎn jing",
+      "translation": {
+        "es": "(n.) ojo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "羊肉",
+      "traditional": "羊肉",
+      "pinyin": "yáng ròu",
+      "translation": {
+        "es": "(n.) cordero",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "药",
+      "traditional": "藥",
+      "pinyin": "yào",
+      "translation": {
+        "es": "(n.) medicina; (va.) querer; desear; (v.) pedir",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "要",
+      "traditional": "要",
+      "pinyin": "yào",
+      "translation": {
+        "es": "(va.) deber; (va.) ir a + inf.; (v.) necesitar; costar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "也",
+      "traditional": "也",
+      "pinyin": "yě",
+      "translation": {
+        "es": "(adv.) también",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "一下",
+      "traditional": "一下",
+      "pinyin": "yī xià",
+      "translation": {
+        "es": "(cn.) una vez; un momento",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "已经",
+      "traditional": "已經",
+      "pinyin": "yǐ jīng",
+      "translation": {
+        "es": "(adv.) ya; (n.) significado; contenido",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "一起",
+      "traditional": "一起",
+      "pinyin": "yī qǐ",
+      "translation": {
+        "es": "(adv.) juntos",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "意思",
+      "traditional": "意思",
+      "pinyin": "yì si",
+      "translation": {
+        "es": "(n.) opinión; idea; (n.) interesante, divertido",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "因为…所以…",
+      "traditional": "因為…所以…",
+      "pinyin": "yīn wèi …suǒ yǐ …",
+      "translation": {
+        "es": "porque… así…; a causa de… entonces…",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "阴",
+      "traditional": "陰",
+      "pinyin": "yīn",
+      "translation": {
+        "es": "(adj.) nublado",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "游泳",
+      "traditional": "遊泳",
+      "pinyin": "yóu yǒng",
+      "translation": {
+        "es": "(v.) nadar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "右边",
+      "traditional": "右邊",
+      "pinyin": "yòu bian",
+      "translation": {
+        "es": "(n.) derecha; a la derecha",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "鱼",
+      "traditional": "魚",
+      "pinyin": "yú",
+      "translation": {
+        "es": "(n.) pez; pescado",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "远",
+      "traditional": "遠",
+      "pinyin": "yuǎn",
+      "translation": {
+        "es": "(adj.) lejos",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "运动",
+      "traditional": "運動",
+      "pinyin": "yùn dòng",
+      "translation": {
+        "es": "(v.) hacer deporte",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "再",
+      "traditional": "再",
+      "pinyin": "zài",
+      "translation": {
+        "es": "(adv.) hacer algo despué de otra acción; (adv.) más; aún más",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "早上",
+      "traditional": "早上",
+      "pinyin": "zǎo shang",
+      "translation": {
+        "es": "(n.) por la mañana",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "丈夫",
+      "traditional": "丈夫",
+      "pinyin": "zhàng fu",
+      "translation": {
+        "es": "(n.) esposo",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "找",
+      "traditional": "找",
+      "pinyin": "zhǎo",
+      "translation": {
+        "es": "(v.) buscar",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "着",
+      "traditional": "著",
+      "pinyin": "zhe",
+      "translation": {
+        "es": "(aux.) usado despué de un verbo, indicando una acción en curso; una acción en curso",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "真",
+      "traditional": "真",
+      "pinyin": "zhēn",
+      "translation": {
+        "es": "(adv.) realmente",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "正在",
+      "traditional": "正在",
+      "pinyin": "zhèng zài",
+      "translation": {
+        "es": "(adv.) estar + gerundio",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "知道",
+      "traditional": "知道",
+      "pinyin": "zhī dào",
+      "translation": {
+        "es": "(v.) saber; entender",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "准备",
+      "traditional": "准備",
+      "pinyin": "zhǔn bèi",
+      "translation": {
+        "es": "(v.) planear; intentar, proponerese; (n.) preparación",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "走",
+      "traditional": "走",
+      "pinyin": "zǒu",
+      "translation": {
+        "es": "(v.) caminar; (v.) irse",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "最",
+      "traditional": "最",
+      "pinyin": "zuì",
+      "translation": {
+        "es": "(adv.) el más (adj. superlativo)",
+        "en": ""
+      }
+    },
+    {
+      "simplified": "左边",
+      "traditional": "左邊",
+      "pinyin": "zuǒ bian",
+      "translation": {
+        "es": "(n.) izquierda; a la izquierda",
+        "en": ""
+      }
+    }
+  ]
+}
