@@ -549,6 +549,58 @@ class TtsManager(private val context: Context) {
         }
     }
 
+    // Preparaciones en curso o terminadas, pendientes de reproducir
+    private val preparations = java.util.concurrent.ConcurrentHashMap<String, Job>()
+
+    /**
+     * Prepara el audio de [text] en segundo plano SIN reproducirlo, para que
+     * [speakPrepared] pueda reproducirlo al instante más tarde.
+     * Solo los motores que guardan un archivo (Tencent y TTS online con caché) lo precargan;
+     * el TTS del sistema y ONNX no tienen nada que precargar.
+     */
+    fun prepare(text: String) {
+        if (!isInitialized || text.isBlank() || preparations.containsKey(text)) return
+        val mode = TtsPreferences.getTtsMode(context)
+
+        val job = scope.launch {
+            try {
+                val file = File(cacheDir, generateFileName(text))
+                if (file.exists() && file.length() > 100) return@launch
+
+                if (mode == "tencent") {
+                    if (tencentTts == null) tencentTts = TencentTts(context)
+                    if (tencentTts?.isConfigured() == true) {
+                        val data = withContext(Dispatchers.IO) { tencentTts?.synthesize(text) }
+                        if (data != null && data.isNotEmpty()) {
+                            withContext(Dispatchers.IO) { file.writeBytes(data) }
+                        }
+                        return@launch
+                    }
+                }
+
+                // Mismo criterio que speak(): solo el modo online usa archivo
+                if (mode != "onnx" && mode != "enhanced" && (useOfflineMode || textToSpeech == null)) {
+                    downloadTtsAudio(text, file)
+                }
+            } catch (e: Exception) {
+                Log.e("TtsManager", "Error preparando audio: ${e.message}", e)
+            }
+        }
+        preparations[text] = job
+    }
+
+    /**
+     * Reproduce [text] cuando termine su preparación (si no hubo preparación, reproduce directamente).
+     * Devuelve el Job de la espera: cancelarlo evita que el audio salga más tarde.
+     */
+    fun speakPrepared(text: String, onComplete: (() -> Unit)? = null): Job {
+        val preparation = preparations.remove(text)
+        return scope.launch {
+            preparation?.join()
+            speak(text, onComplete)
+        }
+    }
+
     fun stop() {
         textToSpeech?.stop()
         mediaPlayer?.stop()

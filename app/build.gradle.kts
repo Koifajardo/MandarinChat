@@ -77,6 +77,8 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
+    // Iconos extendidos (Style, MenuBook, PlayCircle...) para los botones de la barra del chat
+    implementation("androidx.compose.material:material-icons-extended")
     implementation(libs.retrofit)
     implementation(libs.retrofit.gson)
     implementation(libs.okhttp)
@@ -95,6 +97,9 @@ dependencies {
     
     // HanLP para segmentación de palabras y conversión a pinyin
     implementation("com.hankcs:hanlp:portable-1.8.4")
+
+    // NewPipeExtractor para leer subtítulos de YouTube (Práctica YouTube)
+    implementation("com.github.TeamNewPipe:NewPipeExtractor:v0.26.5")
     
     // ONNX Runtime para TTS offline de mejor calidad
     implementation(libs.onnxruntime)

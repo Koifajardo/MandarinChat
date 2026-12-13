@@ -1,5 +1,7 @@
 package com.example.mandarinchat.ui.epub
 
+import androidx.activity.compose.BackHandler
+
 import android.content.Intent
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -56,6 +58,9 @@ fun EpubReaderScreen(
 ) {
     val context = LocalContext.current
     val coroutineScope = rememberCoroutineScope()
+
+    // "Atrás" del sistema vuelve al chat
+    BackHandler { onBack() }
     val currentBook by viewModel.currentBook.collectAsStateWithLifecycle()
     val bookProgress by viewModel.bookProgress.collectAsStateWithLifecycle()
     val currentPage by viewModel.currentPage.collectAsStateWithLifecycle()

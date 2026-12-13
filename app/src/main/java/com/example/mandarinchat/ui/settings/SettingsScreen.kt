@@ -1,5 +1,7 @@
 package com.example.mandarinchat.ui.settings
 
+import androidx.activity.compose.BackHandler
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -24,6 +26,9 @@ import com.example.mandarinchat.preferences.TencentVoicePreferences
 fun SettingsScreen(
     onBack: () -> Unit
 ) {
+    // "Atrás" del sistema vuelve al chat
+    BackHandler { onBack() }
+
     val context = LocalContext.current
     var ttsMode by remember { 
         mutableStateOf(TtsPreferences.getTtsMode(context)) 
