@@ -84,6 +84,7 @@ fun ChatScreen(
     var showSettings by remember { mutableStateOf(false) }
     var showKanjiFlashcards by remember { mutableStateOf(false) }
     var showSentencePractice by remember { mutableStateOf(false) }
+    var showYoutubePractice by remember { mutableStateOf(false) }
     var showEpubReader by remember { mutableStateOf(false) }
     
     // Inicializar y actualizar rol de IA cuando cambie
@@ -140,6 +141,15 @@ fun ChatScreen(
         return
     }
     
+    // Mostrar pantalla de práctica con subtítulos de YouTube si está activa
+    if (showYoutubePractice) {
+        com.example.mandarinchat.ui.youtube.YoutubePracticeScreen(
+            onBack = { showYoutubePractice = false },
+            ttsManager = ttsManager
+        )
+        return
+    }
+
     // Mostrar pantalla de tarjetas de kanjis si está activa
     if (showKanjiFlashcards) {
         com.example.mandarinchat.ui.kanji.KanjiFlashcardsScreen(
@@ -216,6 +226,19 @@ fun ChatScreen(
                 )
             }
             
+            // Botón para práctica con subtítulos de YouTube (a la izquierda)
+            IconButton(
+                onClick = { showYoutubePractice = true },
+                modifier = Modifier.padding(end = 8.dp)
+            ) {
+                // Icono con carácter chino 视 (shì - ver, video)
+                Text(
+                    text = "视",
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+            }
+
             // Botón para lector EPUB (a la izquierda)
             TooltipBox(
                 positionProvider = TooltipDefaults.rememberPlainTooltipPositionProvider(),

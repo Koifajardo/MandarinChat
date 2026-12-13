@@ -95,6 +95,9 @@ dependencies {
     
     // HanLP para segmentación de palabras y conversión a pinyin
     implementation("com.hankcs:hanlp:portable-1.8.4")
+
+    // NewPipeExtractor para leer subtítulos de YouTube (Práctica YouTube)
+    implementation("com.github.TeamNewPipe:NewPipeExtractor:v0.26.5")
     
     // ONNX Runtime para TTS offline de mejor calidad
     implementation(libs.onnxruntime)
