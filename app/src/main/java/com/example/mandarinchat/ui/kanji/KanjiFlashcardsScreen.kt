@@ -1,5 +1,7 @@
 package com.example.mandarinchat.ui.kanji
 
+import androidx.activity.compose.BackHandler
+
 import android.content.Context
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -52,7 +54,8 @@ fun KanjiFlashcardsScreen(
 ) {
     val context = LocalContext.current
     val viewModel: KanjiFlashcardsViewModel = viewModel()
-    val cards by viewModel.cards.collectAsStateWithLifecycle()
+    // Grupo efectivo: HSK seleccionados + "Mis palabras" si está activado
+    val practiceCards by viewModel.practiceCards.collectAsStateWithLifecycle()
     val currentCardIndex by viewModel.currentCardIndex.collectAsStateWithLifecycle()
     val isFlipped by viewModel.isFlipped.collectAsStateWithLifecycle()
     val showAddDialog by viewModel.showAddDialog.collectAsStateWithLifecycle()
@@ -93,7 +96,7 @@ fun KanjiFlashcardsScreen(
     }
 
     LaunchedEffect(currentCardIndex, isQuizMode) {
-        if (isQuizMode && cards.isNotEmpty()) {
+        if (isQuizMode && practiceCards.isNotEmpty()) {
             kotlinx.coroutines.delay(100)
         }
     }
@@ -108,6 +111,15 @@ fun KanjiFlashcardsScreen(
     LaunchedEffect(successMessage) {
         successMessage?.let {
             android.widget.Toast.makeText(context, it, android.widget.Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    // "Atrás" del sistema: primero sale de la sesión o del quiz, y después vuelve al chat
+    BackHandler {
+        when {
+            isSessionActive -> viewModel.endSession()
+            isQuizMode -> viewModel.toggleQuizMode()
+            else -> onBack()
         }
     }
 
@@ -231,7 +243,7 @@ fun KanjiFlashcardsScreen(
                 context = context
             )
 
-            if (cards.isNotEmpty()) {
+            if (practiceCards.isNotEmpty()) {
                 val currentCard = viewModel.getCurrentCard()
                 if (currentCard != null && !isQuizMode) {
                     CardContent(
@@ -243,7 +255,7 @@ fun KanjiFlashcardsScreen(
                         onDelete = { showDeleteConfirmation = currentCard },
                         onPlayTts = { ttsManager.speak(currentCard.kanji) },
                         currentIndex = currentCardIndex,
-                        totalCards = cards.size
+                        totalCards = practiceCards.size
                     )
                 } else if (currentCard != null && isQuizMode) {
                     QuizContent(
@@ -286,7 +298,7 @@ fun KanjiFlashcardsScreen(
     if (showQuizCountDialog) {
         QuizCountDialog(
             currentCount = quizCardCount,
-            maxCount = cards.size,
+            maxCount = practiceCards.size,
             onDismiss = { viewModel.hideQuizCountDialog() },
             onConfirm = { count ->
                 viewModel.startQuizMode(count)

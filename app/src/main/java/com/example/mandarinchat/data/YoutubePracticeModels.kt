@@ -10,7 +10,9 @@ data class YoutubePracticeItem(
     val meaning: String,
     val hskLevel: Int?,
     val difficulty: Int,
-    val sourceLine: String
+    val sourceLine: String,
+    /** true = la palabra se ha desmarcado y no entra en el repaso. Por defecto todas están marcadas. */
+    val excluded: Boolean = false
 )
 
 /**

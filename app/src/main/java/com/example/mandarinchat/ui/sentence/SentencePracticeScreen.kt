@@ -1,5 +1,7 @@
 package com.example.mandarinchat.ui.sentence
 
+import androidx.activity.compose.BackHandler
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -41,6 +43,9 @@ fun SentencePracticeScreen(
     onBack: () -> Unit,
     viewModel: SentencePracticeViewModel = viewModel()
 ) {
+    // "Atrás" del sistema vuelve al chat
+    BackHandler { onBack() }
+
     val context = LocalContext.current
     val selectedLevel by viewModel.selectedLevel.collectAsStateWithLifecycle()
     val isGenerating by viewModel.isGenerating.collectAsStateWithLifecycle()

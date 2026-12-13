@@ -201,66 +201,32 @@ fun ChatScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             // Botón para práctica de Hànzì (a la izquierda)
-            IconButton(
-                onClick = { showKanjiFlashcards = true },
-                modifier = Modifier.padding(end = 8.dp)
-            ) {
-                // Icono personalizado con carácter chino 字 (zì - carácter)
-                Text(
-                    text = "字",
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = MaterialTheme.colorScheme.onSurface
-                )
-            }
+            NavShortcut(
+                icon = NavIcons.Hanzi,
+                label = "Hànzì",
+                onClick = { showKanjiFlashcards = true }
+            )
             
             // Botón para práctica de frases (a la izquierda)
-            IconButton(
-                onClick = { showSentencePractice = true },
-                modifier = Modifier.padding(end = 8.dp)
-            ) {
-                // Icono personalizado con carácter chino 句 (jù - frase)
-                Text(
-                    text = "句",
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = MaterialTheme.colorScheme.onSurface
-                )
-            }
+            NavShortcut(
+                icon = NavIcons.Sentences,
+                label = "Frases",
+                onClick = { showSentencePractice = true }
+            )
             
             // Botón para práctica con subtítulos de YouTube (a la izquierda)
-            IconButton(
-                onClick = { showYoutubePractice = true },
-                modifier = Modifier.padding(end = 8.dp)
-            ) {
-                // Icono con carácter chino 视 (shì - ver, video)
-                Text(
-                    text = "视",
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = MaterialTheme.colorScheme.onSurface
-                )
-            }
+            NavShortcut(
+                icon = NavIcons.Video,
+                label = "YouTube",
+                onClick = { showYoutubePractice = true }
+            )
 
             // Botón para lector EPUB (a la izquierda)
-            TooltipBox(
-                positionProvider = TooltipDefaults.rememberPlainTooltipPositionProvider(),
-                tooltip = {
-                    PlainTooltip {
-                        Text("Lector EPUB")
-                    }
-                },
-                state = rememberTooltipState()
-            ) {
-                IconButton(
-                    onClick = { showEpubReader = true },
-                    modifier = Modifier.padding(end = 8.dp)
-                ) {
-                    // Icono personalizado con carácter chino 书 (shū - libro)
-                    Text(
-                        text = "书",
-                        style = MaterialTheme.typography.headlineMedium,
-                        color = MaterialTheme.colorScheme.onSurface
-                    )
-                }
-            }
+            NavShortcut(
+                icon = NavIcons.Reader,
+                label = "Lector",
+                onClick = { showEpubReader = true }
+            )
             
             // Espaciador para empujar los botones a la derecha
             Spacer(modifier = Modifier.weight(1f))

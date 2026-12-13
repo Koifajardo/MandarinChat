@@ -43,6 +43,11 @@ class KanjiFlashcardsViewModel : ViewModel() {
     private val _cards = MutableStateFlow<List<KanjiCard>>(emptyList())
     val cards: StateFlow<List<KanjiCard>> = _cards.asStateFlow()
 
+    // Palabras que se practican: HSK seleccionados + "Mis palabras" si está activado.
+    // Tarjetas normales y quiz usan este grupo.
+    private val _practiceCards = MutableStateFlow<List<KanjiCard>>(emptyList())
+    val practiceCards: StateFlow<List<KanjiCard>> = _practiceCards.asStateFlow()
+
     private val _currentCardIndex = MutableStateFlow(0)
     val currentCardIndex: StateFlow<Int> = _currentCardIndex.asStateFlow()
 
@@ -228,6 +233,7 @@ class KanjiFlashcardsViewModel : ViewModel() {
 
                 loadHskSelection(context)
                 loadHskWordCounts(context)
+                refreshPracticePool(context)
             } catch (e: Exception) {
                 Log.e("KanjiVM", "Error al cargar tarjetas: ${e.message}", e)
                 _errorMessage.value = "Error al cargar las tarjetas: ${e.message}"
@@ -241,10 +247,21 @@ class KanjiFlashcardsViewModel : ViewModel() {
                 val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
                 val cardsJson = Gson().toJson(_cards.value)
                 prefs.edit().putString(KEY_CARDS, cardsJson).apply()
+                refreshPracticePool(context)
             } catch (e: Exception) {
                 Log.e("KanjiVM", "Error al guardar tarjetas: ${e.message}", e)
             }
         }
+    }
+
+    /** Recalcula el grupo de palabras practicadas y mantiene el índice dentro de rango. */
+    private fun refreshPracticePool(context: Context) {
+        val pool = getAvailableWords(context)
+        _practiceCards.value = pool
+        if (_currentCardIndex.value >= pool.size) {
+            _currentCardIndex.value = 0
+        }
+        _isFlipped.value = false
     }
 
     private fun loadHskSelection(context: Context) {
@@ -312,11 +329,13 @@ class KanjiFlashcardsViewModel : ViewModel() {
         }
         _selectedHskLevels.value = current
         saveHskSelection(context)
+        refreshPracticePool(context)
     }
 
     fun toggleIncludeUserWords(context: Context) {
         _includeUserWords.value = !_includeUserWords.value
         saveHskSelection(context)
+        refreshPracticePool(context)
     }
 
     fun showHskSelectionDialog() {
@@ -863,6 +882,10 @@ REGLAS IMPORTANTES PARA EL PINYIN:
     }
 
     fun deleteCard(context: Context, card: KanjiCard) {
+        if (card.category != "user") {
+            _errorMessage.value = "Solo puedes eliminar tus propias palabras"
+            return
+        }
         viewModelScope.launch {
             try {
                 _cards.value = _cards.value.filter { it.id != card.id }
@@ -887,15 +910,15 @@ REGLAS IMPORTANTES PARA EL PINYIN:
     }
 
     fun nextCard() {
-        if (_cards.value.isEmpty()) return
-        _currentCardIndex.value = (_currentCardIndex.value + 1) % _cards.value.size
+        if (_practiceCards.value.isEmpty()) return
+        _currentCardIndex.value = (_currentCardIndex.value + 1) % _practiceCards.value.size
         _isFlipped.value = false
     }
 
     fun previousCard() {
-        if (_cards.value.isEmpty()) return
+        if (_practiceCards.value.isEmpty()) return
         _currentCardIndex.value = if (_currentCardIndex.value == 0) {
-            _cards.value.size - 1
+            _practiceCards.value.size - 1
         } else {
             _currentCardIndex.value - 1
         }
@@ -929,8 +952,8 @@ REGLAS IMPORTANTES PARA EL PINYIN:
             }
         } else {
             val index = _currentCardIndex.value
-            return if (index >= 0 && index < _cards.value.size) {
-                _cards.value[index]
+            return if (index >= 0 && index < _practiceCards.value.size) {
+                _practiceCards.value[index]
             } else {
                 null
             }
@@ -946,12 +969,12 @@ REGLAS IMPORTANTES PARA EL PINYIN:
     }
 
     fun startQuizMode(count: Int) {
-        if (_cards.value.isEmpty()) {
-            _errorMessage.value = "No hay tarjetas para practicar"
+        if (_practiceCards.value.isEmpty()) {
+            _errorMessage.value = "No hay palabras para practicar. Selecciona niveles HSK o añade palabras."
             return
         }
 
-        val availableCount = minOf(count, _cards.value.size)
+        val availableCount = minOf(count, _practiceCards.value.size)
         _quizCardCount.value = availableCount
 
         _quizOptions.value = emptyList()
@@ -959,7 +982,7 @@ REGLAS IMPORTANTES PARA EL PINYIN:
         _selectedAnswerIndex.value = null
         _isAnswerCorrect.value = null
 
-        val shuffledCards = _cards.value.shuffled().take(availableCount)
+        val shuffledCards = _practiceCards.value.shuffled().take(availableCount)
         _quizCards.value = shuffledCards
         _currentCardIndex.value = 0
         _isQuizMode.value = true
@@ -982,12 +1005,17 @@ REGLAS IMPORTANTES PARA EL PINYIN:
         val currentCard = getCurrentCard() ?: return
         val correctPinyin = currentCard.pinyin
 
-        val otherCards = _cards.value.filter { it.kanji != currentCard.kanji }
-        val incorrectOptions = if (otherCards.size >= 3) {
-            otherCards.shuffled().take(3).map { it.pinyin }
+        // Distractores con pinyin distinto al correcto y sin repetirse entre sí
+        val distractors = _practiceCards.value
+            .filter { it.kanji != currentCard.kanji && it.pinyin != correctPinyin }
+            .map { it.pinyin }
+            .distinct()
+        val incorrectOptions = if (distractors.size >= 3) {
+            distractors.shuffled().take(3)
         } else {
             val genericPinyin = listOf("mā", "nǐ", "hǎo", "shì", "wǒ", "tā", "zài", "yǒu")
-            genericPinyin.filter { it != correctPinyin }.shuffled().take(3)
+                .filter { it != correctPinyin && it !in distractors }
+            (distractors + genericPinyin.shuffled()).take(3)
         }
 
         val allOptions = (listOf(correctPinyin) + incorrectOptions).shuffled()
@@ -1042,7 +1070,7 @@ REGLAS IMPORTANTES PARA EL PINYIN:
         return if (_isQuizMode.value) {
             _quizCards.value.size
         } else {
-            _cards.value.size
+            _practiceCards.value.size
         }
     }
 
